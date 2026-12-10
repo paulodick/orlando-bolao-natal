@@ -86,8 +86,10 @@ h2 { font-size: clamp(1.75rem, 5.6vw + 0.4rem, 3rem); }
 .comprar-bloco { display: grid; gap: 6px; }
 .link-presente { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; font-size: 0.8125rem; color: var(--suave); text-underline-offset: 4px; }
 @media (min-width: 860px) {
-  .topo { max-width: 1040px; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); column-gap: 56px; row-gap: 14px; align-items: start; padding-top: 40px; padding-bottom: 56px; }
+  .topo { max-width: 1120px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 56px; row-gap: 14px; align-items: start; padding-top: 40px; padding-bottom: 56px; }
   .topo > .abertura { grid-column: 2; grid-row: 1 / span 9; position: sticky; top: 104px; }
+  .abertura .video-4x3 { aspect-ratio: 4 / 5; max-height: calc(100vh - 140px); width: 100%; }
+  .abertura .video-4x3 img { height: 100%; object-fit: cover; }
   .topo > :not(.abertura) { grid-column: 1; }
   .topo h1 { font-size: 3.25rem; }
   .subtitulo { font-size: 1.1875rem; } .apoio { font-size: 1.0625rem; } .credencial { font-size: 0.8125rem; }
