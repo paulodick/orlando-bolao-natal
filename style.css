@@ -58,6 +58,7 @@ h2 { font-size: clamp(1.75rem, 5.6vw + 0.4rem, 3rem); }
 /* ---------- vídeo em fachada (só carrega ao tocar) ---------- */
 .video { position: relative; overflow: hidden; background: #000; border-radius: 14px; aspect-ratio: 16 / 9; }
 .video-4x5 { aspect-ratio: 4 / 5; }
+.video-4x3 { aspect-ratio: 4 / 3; }
 .video.expandido { aspect-ratio: 9 / 16; max-height: 78svh; width: min(100%, 420px); margin-inline: auto; }
 .video video { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
 .video-fachada { all: unset; box-sizing: border-box; cursor: pointer; position: relative; display: block; width: 100%; height: 100%; }
