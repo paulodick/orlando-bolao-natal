@@ -1,0 +1,8 @@
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|txt|xml)$">
+Header set Cache-Control "no-cache, must-revalidate"
+</FilesMatch>
+<FilesMatch "\.(mp4|webp|jpg|png|svg)$">
+Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+</IfModule>
