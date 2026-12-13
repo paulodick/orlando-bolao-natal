@@ -95,6 +95,7 @@
     el.setAttribute("playsinline", ""); el.setAttribute("preload", "auto");
     el.setAttribute("aria-label", btn.getAttribute("data-titulo") || "Vídeo");
     caixa.classList.add("expandido");
+    var fig = caixa.closest ? caixa.closest(".dep") : null; if (fig) fig.classList.add("tocando");
     caixa.replaceChild(el, btn);
     var leg = caixa.querySelector(".video-legenda"); if (leg) leg.hidden = true;
     el.setAttribute("tabindex", "-1");
@@ -133,4 +134,14 @@
     atualizarBarra();
     window.__atualizarBarra = atualizarBarra;
   }
+
+  /* faixa do topo: ao rolar, só a linha da contagem fica presa (o texto sai da tela) */
+  function ajustarFaixa() {
+    var f = doc.querySelector(".faixa"), c = f && f.querySelector(".contagem");
+    if (!f || !c || !f.offsetHeight) return;
+    f.style.setProperty("--faixa-topo", "-" + Math.max(0, c.offsetTop - 5) + "px");
+  }
+  ajustarFaixa();
+  window.addEventListener("resize", ajustarFaixa);
+  if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(ajustarFaixa);
 })();
