@@ -1,4 +1,3 @@
-# Natal do Bolão — prévia
+# Natal do Bolão
 
-Prévia da página de Natal (Meta Pandeiro + Meta Timbau). **Não é a página de vendas.**
-Sem pixel, sem Clarity, `noindex`. Os campos em amarelo `{{...}}` ainda faltam preencher.
+Página de Natal (Meta Pandeiro + Meta Timbau de presente). Publicada em natal.orlandobolão.com.
